@@ -1,5 +1,4 @@
-{ 
-
+{
   "games": [
     {
       "name": "R.E.P.O.",
@@ -351,12 +350,108 @@
       "url": "https://kay-who-codes.github.io/Ultimate-Drinking-Cards/",
       "popularity": "5",
       "hoverColor": "#f9f9f9"
+    },
+    {
+      "name": "Trash Day",
+      "tags": [
+        "Funny",
+        "Co-op",
+        "Exploration"
+      ],
+      "players": "1-6",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3314580/8568fac5db0976e24e98b9d2abb5d152ed379537/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/3314580/",
+      "popularity": "6",
+      "hoverColor": "#29adff"
+    },
+    {
+      "name": "Crab Game",
+      "tags": [
+        "Action",
+        "Co-op",
+        "Funny",
+        "PvP",
+        "Party",
+        "Survival"
+      ],
+      "players": "2-35",
+      "image": "https://steamcdn-a.akamaihd.net/steam/apps/1782210/library_600x900.jpg",
+      "url": "https://store.steampowered.com/app/1782210/",
+      "hoverColor": "#f04799",
+      "popularity": "5"
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 4",
+      "tags": [
+        "Action",
+        "Co-op",
+        "FPS",
+        "PvP",
+        "Shooter"
+      ],
+      "players": "1-64",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/c71bc2cb60e440d1a0d2435d0c06c4d4a4050edf/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4435490/",
+      "popularity": "6",
+      "hoverColor": "#fff70f"
+    },
+    {
+      "name": "Magic: The Gathering Arena",
+      "tags": [
+        "Board/Card",
+        "PvP",
+        "Free to Play",
+        "Strategy"
+      ],
+      "players": "2",
+      "image": "https://steamcdn-a.akamaihd.net/steam/apps/2141910/library_600x900.jpg",
+      "url": "https://store.steampowered.com/app/2141910/",
+      "popularity": "1",
+      "hoverColor": "#ff2800"
+    },
+    {
+      "name": "Gamble With Your Friends",
+      "tags": [
+        "Co-op",
+        "Funny",
+        "Board/Card",
+        "Strategy"
+      ],
+      "players": "1-4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3892270/aae0d37eb09a4e20706805e0db735fbbe04ecd15/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/3892270/",
+      "popularity": "2",
+      "hoverColor": "#f9c148"
+    },
+    {
+      "name": "MECCHA CHAMELEON",
+      "tags": [
+        "Funny",
+        "PvP",
+        "Survival"
+      ],
+      "players": "2-10",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4704690/ac3c3c6d61e772101de5f95ac08b425e1b878ca8/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4704690/",
+      "popularity": "4",
+      "hoverColor": "#fe9c67"
+    },
+    {
+      "name": "Super Battle Golf",
+      "tags": [
+        "Action",
+        "Funny",
+        "Party",
+        "PvP",
+        "Sport"
+      ],
+      "players": "1-8",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/cda4e25c290ff101edea87acb2fb817c3e0b3ba7/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4069520/",
+      "popularity": "5",
+      "hoverColor": "#59c251"
     }
   ],
-
-
-
-  
   "wishlist": [
     {
       "name": "Crashout Crew",
@@ -423,6 +518,126 @@
       "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3438850/b6d53cfeb297d0a5f481d72b390a749d59fdcf99/capsule_616x353.jpg?t=1758903286",
       "url": "https://store.steampowered.com/app/3438850/Sledding_Game",
       "hoverColor": "#87ceeb"
+    },
+    {
+      "name": "SEED",
+      "tags": [
+        "Co-op",
+        "Creative",
+        "Exploration",
+        "Roleplay",
+        "Survival",
+        "MMO"
+      ],
+      "players": "2+",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2938800/06049290a8c2139d0601de1467de5b9236466a02/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/2938800/",
+      "hoverColor": "#79fbb8"
+    },
+    {
+      "name": "Haunted Heist",
+      "tags": [
+        "Action",
+        "Co-op",
+        "Funny",
+        "Party",
+        "PvP",
+        "Social Deduction",
+        "Spooky"
+      ],
+      "players": "3-8",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4024440/90f737de863251fa5415affca032d2d519b06959/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4024440/",
+      "hoverColor": "#ff0f0f"
+    },
+    {
+      "name": "Murderous Pursuits",
+      "tags": [
+        "PvP",
+        "Social Deduction"
+      ],
+      "players": "1-8",
+      "image": "https://steamcdn-a.akamaihd.net/steam/apps/638070/library_600x900.jpg",
+      "url": "https://store.steampowered.com/app/638070/",
+      "hoverColor": "#d98e0d"
+    },
+    {
+      "name": "How to Fish",
+      "tags": [
+        "Co-op",
+        "Funny",
+        "Party"
+      ],
+      "players": "1-4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/280684ffc5f512083f4e81a551df2b9ae3ff71db/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4001890/",
+      "hoverColor": "#47a6f9"
+    },
+    {
+      "name": "Wreckfest",
+      "tags": [
+        "Action",
+        "Driving",
+        "Funny",
+        "PvP",
+        "Sport"
+      ],
+      "players": "1-24",
+      "image": "https://steamcdn-a.akamaihd.net/steam/apps/228380/library_600x900.jpg",
+      "url": "https://store.steampowered.com/app/228380/",
+      "hoverColor": "#ffbd2e"
+    },
+    {
+      "name": "The Outlast Trials",
+      "tags": [
+        "Action",
+        "Co-op",
+        "Exploration",
+        "Spooky",
+        "Survival"
+      ],
+      "players": "2-4",
+      "image": "https://steamcdn-a.akamaihd.net/steam/apps/1304930/library_600x900.jpg",
+      "url": "https://store.steampowered.com/app/1304930/",
+      "hoverColor": "#367240"
+    },
+    {
+      "name": "Project Zomboid",
+      "tags": [
+        "Action",
+        "Co-op",
+        "Exploration",
+        "Spooky",
+        "Survival"
+      ],
+      "players": "1-20",
+      "image": "https://steamcdn-a.akamaihd.net/steam/apps/108600/library_600x900.jpg",
+      "url": "https://store.steampowered.com/app/108600/",
+      "hoverColor": "#2a5c9d"
+    },
+    {
+      "name": "Finals Week",
+      "tags": [
+        "Co-op",
+        "Funny"
+      ],
+      "players": "1-4",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4715160/af6057415ac205d16a4ed76cf96b13a1dccbd2cd/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4715160/",
+      "hoverColor": "#c44217"
+    },
+    {
+      "name": "HANDS OVER",
+      "tags": [
+        "Action",
+        "Board/Card",
+        "PvP",
+        "Spooky"
+      ],
+      "players": "5",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4661070/432f0e66cd55980f657707536f8db7313004e5e6/library_capsule.jpg",
+      "url": "https://store.steampowered.com/app/4661070/",
+      "hoverColor": "#ff3838"
     }
   ]
 }
